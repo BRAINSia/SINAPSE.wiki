@@ -3,10 +3,10 @@
 Used the following paper for reference of porcine brain anatomy : [Comparative anatomy of the pig brain](https://d-nb.info/1073547787/34)
 
 
-MidbrainPontineJunction : junstion between the pons and the trapezoid body
+MidbrainPontineJunction : upper junction of the pons, near the interpeduncular nucleus
 
 ![MPJ](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/minipig_anatomy_screenshots/MidbrainPontineJunction_minipig.png)
 
-Basal Pons : junction of pons and medulla oblongata (check anatomy) 
+Basal Pons : junction between the pons and the trapezoid body
 
 ![BasalPons](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/minipig_anatomy_screenshots/BasalPons_minipig.png)
