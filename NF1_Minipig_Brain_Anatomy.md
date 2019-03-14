@@ -1,4 +1,4 @@
-### Midbrain Anatomy
+## Midbrain Anatomy
 
 Used the following paper for reference of porcine brain anatomy : 
 
@@ -30,6 +30,8 @@ Midbrain Superior Primary Fissure :
 Midbrain Inferior Primary Fissure : 
 
 ![Primary_Fissure_Inferior](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/minipig_anatomy_screenshots/mid_prim_inf_minipig.png)
+
+## Non Midbrain Anatomy
 
 Left Front Pole : 
 
