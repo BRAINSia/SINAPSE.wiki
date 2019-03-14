@@ -15,3 +15,8 @@ Rostrum: Defined as the posterior tip of the rostrum of the corpus callosum on t
 
 ![Rostrum](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/minipig_anatomy_screenshots/minipig_Rostrum.png)
 
+Genu: most concave point of the posterior border of the genu of the corpus callosum on the MSP
+
+![Genu](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/minipig_anatomy_screenshots/minipig_genu.png)
+
+
