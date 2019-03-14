@@ -38,3 +38,11 @@ Left Front Pole :
 Right Front Pole:
 
 ![r_front_pole](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/minipig_anatomy_screenshots/right_front_pole_minipig.png)
+
+Left Caudate Head:
+
+![L_Caudate_head](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/minipig_anatomy_screenshots/left_caudate_head_minipig.png)
+
+Right Caudate Head:
+
+![Left_Caudate_Head](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/minipig_anatomy_screenshots/right_caudate_head_minipig.png)
