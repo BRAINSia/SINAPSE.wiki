@@ -10,3 +10,8 @@ MidbrainPontineJunction : upper junction of the pons, near the interpeduncular n
 Basal Pons : junction between the pons and the trapezoid body
 
 ![BasalPons](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/minipig_anatomy_screenshots/BasalPons_minipig.png)
+
+Rostrum: Defined as the posterior tip of the rostrum of the corpus callosum on the MSP
+
+![Rostrum](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/minipig_anatomy_screenshots/minipig_Rostrum.png)
+
