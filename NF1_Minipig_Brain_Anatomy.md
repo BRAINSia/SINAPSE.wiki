@@ -49,11 +49,11 @@ Right Caudate Head:
 
 ![Right_Caudate_Head](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/minipig_anatomy_screenshots/right_caudate_head_minipig.png)
 
-Left Temp Pole:
+Right Temp Pole:
 
 ![Left_Temp_Pole](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/minipig_anatomy_screenshots/Right_Temp_Pole_minipig.png)
 
-Right Temp Pole:
+Left Temp Pole:
 
-![Right Temp Pole](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/minipig_anatomy_screenshots/left_front_pole_minipig.png)
+![Right Temp Pole](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/minipig_anatomy_screenshots/Left_temp_pole_minipig.png)
 
