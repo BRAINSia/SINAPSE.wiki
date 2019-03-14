@@ -21,9 +21,7 @@ Genu: most concave point of the posterior border of the genu of the corpus callo
 
 Superior Primary Fissure : 
 
-![Sup_PrimaryFissure]
-(https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/minipig_anatomy_screenshots/mid_primaryfissure_superior_minipig.png)
-
+![Midbrain_Primary_Fissure_Superior](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/minipig_anatomy_screenshots/mid_primaryfissure_superior_minipig.png)
 
 
 
