@@ -31,4 +31,10 @@ Midbrain Inferior Primary Fissure :
 
 ![Primary_Fissure_Inferior](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/minipig_anatomy_screenshots/mid_prim_inf_minipig.png)
 
+Left Front Pole : 
 
+![l_front_pole](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/minipig_anatomy_screenshots/left_front_pole_minipig.png)
+
+Right Front Pole:
+
+![r_front_pole](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/minipig_anatomy_screenshots/right_front_pole_minipig.png)
