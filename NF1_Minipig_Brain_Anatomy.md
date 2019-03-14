@@ -64,3 +64,11 @@ Right Lateral Extreme:
 Left Lateral Extreme:
 
 ![Left Lateral Extreme](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/minipig_anatomy_screenshots/left_lateral_extreme_minipig.png)
+
+Left Ventricle:
+
+![Left Ventricle](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/minipig_anatomy_screenshots/left_ventricle_minipig.png)
+
+Right Ventricle:
+
+![Right Ventricle](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/minipig_anatomy_screenshots/right_ventricle_minipig.png)
