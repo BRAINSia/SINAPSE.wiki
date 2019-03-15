@@ -60,11 +60,11 @@ Left Temp Pole:
 
 ![Right Temp Pole](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/minipig_anatomy_screenshots/Left_temp_pole_minipig.png)
 
-Right Lateral Extreme:
+Right Lateral Extreme: rightmost extreme of the cerebrum
 
 ![Right lateral Extreme](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/minipig_anatomy_screenshots/right_lateral_extreme_minipig.png)
 
-Left Lateral Extreme:
+Left Lateral Extreme: left most extreme of the cerebrum
 
 ![Left Lateral Extreme](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/minipig_anatomy_screenshots/left_lateral_extreme_minipig.png)
 
