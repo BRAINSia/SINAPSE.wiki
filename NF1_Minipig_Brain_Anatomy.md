@@ -41,7 +41,9 @@ Right Front Pole:
 
 ![r_front_pole](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/minipig_anatomy_screenshots/right_front_pole_minipig.png)
 
+
 **Recheck these with multiple subjects**
+
 Left Caudate Head: Centroid of the last anterior piece of gray matter tissue of the head of the caudate
 
 ![L_Caudate_head](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/minipig_anatomy_screenshots/left_caudate_head_minipig.png)
