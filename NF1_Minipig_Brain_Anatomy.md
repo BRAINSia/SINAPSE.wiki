@@ -19,7 +19,7 @@ Rostrum: Defined as the posterior tip of the rostrum of the corpus callosum on t
 
 ![Rostrum](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/minipig_anatomy_screenshots/minipig_Rostrum.png)
 
-Genu: most concave point of the posterior border of the genu of the corpus callosum on the MSP
+Genu: most concave point of the posterior border of the genu of the corpus callosum on the MSP 
 
 ![Genu](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/minipig_anatomy_screenshots/minipig_genu.png)
 
@@ -41,11 +41,11 @@ Right Front Pole:
 
 ![r_front_pole](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/minipig_anatomy_screenshots/right_front_pole_minipig.png)
 
-Left Caudate Head:
+Left Caudate Head: Centroid of the last anterior piece of gray matter tissue of the head of the caudate
 
 ![L_Caudate_head](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/minipig_anatomy_screenshots/left_caudate_head_minipig.png)
 
-Right Caudate Head:
+Right Caudate Head: Centroid of the last anterior piece of gray matter tissue of the head of the caudate 
 
 ![Right_Caudate_Head](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/minipig_anatomy_screenshots/right_caudate_head_minipig.png)
 
@@ -65,10 +65,10 @@ Left Lateral Extreme:
 
 ![Left Lateral Extreme](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/minipig_anatomy_screenshots/left_lateral_extreme_minipig.png)
 
-Left Ventricle:
+Left Lateral Ventricle:
 
 ![Left Ventricle](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/minipig_anatomy_screenshots/left_ventricle_minipig.png)
 
-Right Ventricle:
+Right  Lateral Ventricle:
 
 ![Right Ventricle](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/minipig_anatomy_screenshots/right_ventricle_minipig.png)
