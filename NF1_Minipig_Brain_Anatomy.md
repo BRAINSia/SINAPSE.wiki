@@ -1,7 +1,8 @@
 # Current Status
 following fcsvs markup files have been completed for subjects:
 
-FILELOCATION: /Shared/johnsonhj/2018Projects/20180514_MiniPig_BIDS/fcsv_Im_Pairs
+FILELOCATION: 
+*         /Shared/johnsonhj/2018Projects/20180514_MiniPig_BIDS/fcsv_Im_Pairs
 
 - [x] Ada 
 
