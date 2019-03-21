@@ -16,15 +16,15 @@ FILELOCATION:
 
 - [x] Charlene
 
-- [ ] Charlotte
+- [x] Charlotte
 
 - [x] Cleopatra
 
 - [x] Diana 
 
-- [ ] Else
+- [ ] Else (1 completed so far)
 
-- [ ] Fergie
+- [ ] Fergie (1 completed so far)
 
 
 12 folders completed containing 33 image/fcsv markup pairs
