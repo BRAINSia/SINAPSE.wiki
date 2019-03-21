@@ -1,6 +1,8 @@
 # Current Status
 following fcsvs markup files have been completed for subjects:
 
+FILELOCATION: /Shared/johnsonhj/2018Projects/20180514_MiniPig_BIDS/fcsv_Im_Pairs
+
 - [x] Ada 
 
 - [x] Adelheid : *excluded sub-adelheid313 ses-20160801 due to noise. I think 2 scans were taken due to the fuzziness of the image
