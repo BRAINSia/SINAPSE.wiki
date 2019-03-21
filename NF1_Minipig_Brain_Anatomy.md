@@ -1,3 +1,10 @@
+# Current Status
+following fcsvs markup files have been completed for subjects:
+Ada
+Adelheid
+Agrippina
+
+
 ## Midbrain Anatomy
 
 Used the following paper for reference of porcine brain anatomy : 
