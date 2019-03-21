@@ -27,7 +27,7 @@ FILELOCATION:
 - [ ] Fergie
 
 
-
+12 folders completed containing 33 image/fcsv markup pairs
 
 
 ## Midbrain Anatomy
