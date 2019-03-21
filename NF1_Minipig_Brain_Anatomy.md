@@ -1,7 +1,7 @@
 # Current Status
 following fcsvs markup files have been completed for subjects:
 
--[X] Ada 
+- [x] Ada 
 
 Adelheid : *excluded sub-adelheid313 ses-20160801 due to noise. I think 2 scans were taken due to the fuzziness of the image
 
