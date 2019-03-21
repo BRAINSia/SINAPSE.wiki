@@ -3,9 +3,11 @@ following fcsvs markup files have been completed for subjects:
 
 - [x] Ada 
 
-Adelheid : *excluded sub-adelheid313 ses-20160801 due to noise. I think 2 scans were taken due to the fuzziness of the image
+- [x] Adelheid : *excluded sub-adelheid313 ses-20160801 due to noise. I think 2 scans were taken due to the fuzziness of the image
 
-Agrippina: one session had 2 scans, one of which was extremely noisy. did not create a markup for that noisy image yet
+- [x] Agrippina: one session had 2 scans, one of which was extremely noisy. did not create a markup for that noisy image yet
+
+- [x] Beatrix
 
 
 ## Midbrain Anatomy
