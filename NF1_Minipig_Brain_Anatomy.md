@@ -9,6 +9,23 @@ following fcsvs markup files have been completed for subjects:
 
 - [x] Beatrix
 
+- [x] Camilla
+
+- [x] Charlene
+
+- [ ] Charlotte
+
+- [x] Cleopatra
+
+- [x] Diana 
+
+- [ ] Else
+
+- [ ] Fergie
+
+
+
+
 
 ## Midbrain Anatomy
 
