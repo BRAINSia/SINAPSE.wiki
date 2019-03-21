@@ -1,4 +1,4 @@
-# Current Status
+# Current Status --- 33 of 118 scans complete
 following fcsvs markup files have been completed for subjects:
 
 FILELOCATION: 
