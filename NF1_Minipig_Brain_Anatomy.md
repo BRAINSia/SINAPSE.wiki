@@ -54,9 +54,9 @@ FILELOCATION:
 
 #### currently working on the following
 
-- [ ] Kate412 (5 scans)
+- [ ] Kate (5 scans)
 
-- [ ] Katharina160 (4 Scans)
+- [ ] Katharina (4 Scans)
 
 - [ ] Leopoldine (4 Scans )
 
