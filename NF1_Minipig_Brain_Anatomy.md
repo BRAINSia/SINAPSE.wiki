@@ -1,4 +1,4 @@
-# Current Status --- 36 of 118 scans complete
+# Current Status --- 42 of 118 scans complete
 following fcsvs markup files have been completed for subjects:
 
 FILELOCATION: 
@@ -24,7 +24,8 @@ FILELOCATION:
 
 - [x] Else
 
-- [ ] Fergie (1 completed so far)
+- [x] Fergie
+
 
 
 12 folders completed containing 33 image/fcsv markup pairs
