@@ -54,7 +54,8 @@ FILELOCATION:
 
 #### currently working on the following
 
-- [ ] Kate (5 scans)
+- [ ] Kate (5 scans) - ses-20121228 orientation needs to be flipped and realigned
+
 
 - [ ] Katharina (4 Scans)
 
