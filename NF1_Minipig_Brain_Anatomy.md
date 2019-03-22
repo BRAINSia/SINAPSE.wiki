@@ -17,7 +17,7 @@
 * r_caud_head
 
 
-# Current Status --- 42 of 118 scans complete
+# Current Status --- 51 of 118 sessions have markups finished
 following fcsvs markup files have been completed for subjects:
 
 FILELOCATION: 
