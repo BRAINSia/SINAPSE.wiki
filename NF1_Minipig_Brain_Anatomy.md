@@ -28,9 +28,9 @@ FILELOCATION:
 
 #### currently working on the following
 
-- [ ] GraceKelly (1 scan)
+- [x] GraceKelly (1 scan)
 
-- [ ] Hedwig (4 scans)
+- [x] Hedwig (4 scans)
 
 - [ ] Juliana (4 scans)
 
