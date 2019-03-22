@@ -22,7 +22,7 @@ FILELOCATION:
 
 - [x] Diana 
 
-- [ ] Else (1 completed so far)
+- [x] Else
 
 - [ ] Fergie (1 completed so far)
 
