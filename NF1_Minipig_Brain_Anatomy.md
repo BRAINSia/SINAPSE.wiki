@@ -1,3 +1,22 @@
+## selected points to mark
+
+* BPons
+* MPJ
+* mid_prim_sup
+* mid_prim_inf
+* r_lat_ext
+* l_lat_ext
+* r_occ_pole
+* l_occ_pole
+* r_sup_ext
+* rostrum
+* genu
+* r_ventricle
+* l_ventricle
+* l_caud_head
+* r_caud_head
+
+
 # Current Status --- 42 of 118 scans complete
 following fcsvs markup files have been completed for subjects:
 
