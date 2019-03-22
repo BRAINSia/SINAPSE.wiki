@@ -26,6 +26,14 @@ FILELOCATION:
 
 - [x] Fergie
 
+#### currently working on the following
+
+- [ ] GraceKelly (1 scan)
+
+- [ ] Hedwig (4 scans)
+
+- [ ] Juliana (4 scans)
+
 
 
 12 folders completed containing 33 image/fcsv markup pairs
