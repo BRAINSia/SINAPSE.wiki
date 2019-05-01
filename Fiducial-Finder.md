@@ -4,3 +4,10 @@ abpwrs@caudate:/localscratch/Users/johnsonhj/20181002_LesionMappingBAW/UIOWA2018
 
 Path to data:
 /Shared/sinapse/tmp_phd_data
+
+
+NiftyNet command:
+``` bash
+cd /NiftyNet/
+python net_run.py -a niftynet.contrib.landmark_application.landmark_application.LandmarkApplication -c /path/to/config.ini
+```
