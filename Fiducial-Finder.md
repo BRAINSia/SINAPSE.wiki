@@ -13,7 +13,17 @@ python net_run.py -a niftynet.contrib.landmark_application.landmark_application.
 ```
 
 ### NiftyNet files to add/modify
-Landmark_
-
-
-
+This is the custom config file we will want to use to run landmark detection
+```text
+/PATH/TO/SINAPSE/20190329_FiducialFinder/networks/test_landmark_1/test_landmark_1_config.ini
+```
+This is the LandmarkApplication class that will run our landmark detection networks.      
+NOTE: this is **BRAINSia/NiftyNet** not NifTk/NiftyNet
+```text
+/PATH/TO/NiftyNet/niftynet/contrib/landmark_application/landmark_application.py
+```
+This file & directory needs to be created. This will read in our fcsv files and create the Tensorflow Tensor that represents the 1D vector output.
+```text
+/PATH/TO/NiftyNet/niftynet/contrib/fcsv_loader/fcsv_loader.py
+/PATH/TO/NiftyNet/niftynet/contrib/fcsv_loader/__init__.py
+```
