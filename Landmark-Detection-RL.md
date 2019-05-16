@@ -43,3 +43,5 @@ Traceback (most recent call last):
   File "/home/arjjain/tpmedrl/lib/python3.6/site-packages/tensorpack/graph_builder/model_desc.py", line 116, in inputs
     raise NotImplementedError()
 NotImplementedError
+
+Tried cloning the tensorpack repo since that also has a DQN example code. Didn't work(error1.log).
