@@ -106,3 +106,16 @@ gifname = self.filename[0] + '.gif' on line 810
 remove i=1 in line 731
 Line 766, 'Agent ' to be replaced with 'Agent ' + str(i)
 
+Till now
+Single Agent works fine
+Multi Agent works but the inferences show the agents going away from the target. Need to train more to confirm.
+
+Things to do
+
+Check if it works on Data Tranforms like rotation.
+Get the actual coordinates of the predicted fiducials
+Read the paper (Brain Constellation)
+Try defacing on the network
+write scripts for automating preprocess input 
+make a poster
+use all this to get the landmarks AC LE RE PC automatically
