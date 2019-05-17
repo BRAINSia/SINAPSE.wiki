@@ -76,3 +76,33 @@ Traceback (most recent call last):
 AssertionError: No argument nl in Conv3D
 
 Go to YOUR_ENV/lib/python3.6/site-packages/tensorpack_medical/models/conv3d.py and comment out the first definition of Conv3D and uncomment the second definition. Working Fine
+
+Create a new venv for testing multiagent. 
+Go to data/filenames, and for both the files, just keep the first line (Only 1 example)
+Change files_list[X] to files_list[X].name in filesListBrainMRLandmark __init__ (dataReader.py)
+replace filesListFetalUSLandmark with filesListBrainMRLandmark in medicalplayer __init__ (medical.py)
+For all the Fully Connected blocks in DQN.py, replace activation with nl
+Make the steps per epoch to be 1000 for now
+make it all_landmarks[i] on line 285 dataReader.py 
+These steps make the training work. i.e we could run the command python3 DQN.py --task train --algo DQN --gpu 0 --agents 2 --files './data/filenames/image_files.txt' './data/filenames/landmark_files.txt' 
+Interrupt it after 1 epoch
+
+python3 DQN.py --task train --algo DQN --gpu 0 --agents 2 --files './data/filenames/image_files.txt' './data/filenames/landmark_files.txt' also works fine. Interrupt it.
+
+Modify task = args.task on line 272 DQN.py
+
+replace target_point = self._target_loc[i] by
+ target_point = None
+ if self.task != 'play':
+     target_point = self._target_loc[i]
+ on line 734 medical.py
+
+python3 DQN.py --task play --algo DQN --gpu 0 --agents 2  --load ./train_log/dev/model-1000 --files './data/filenames
+/image_files.txt' also works
+
+In medical.py
+
+gifname = self.filename[0] + '.gif' on line 810
+remove i=1 in line 731
+Line 766, 'Agent ' to be replaced with 'Agent ' + str(i)
+
