@@ -135,4 +135,6 @@ write scripts for easy installation  [[https://drive.google.com/open?id=1Z7v9WAZ
 
 make a poster
 
+tensorboard support 
+
 use all this to get the landmarks AC LE RE PC automatically
