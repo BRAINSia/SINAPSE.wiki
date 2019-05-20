@@ -112,6 +112,13 @@ Single Agent works fine
 
 Multi Agent works but the inferences show the agents going away from the target. Need to train more to confirm.
 
+Multi agent changes contd
+
+in medical.py, on line 249, make it filepath[0], and, insert the line self._image, self._target_loc, self.filepath, self.spacing = next(self.sampled_files) just below it.
+add self._images = None on line 174, self._images = [] on line 248, create variable lists, self.spacings, self._target_locs, self._images to store these just like filepath is being stored
+
+
+
 Things to do
 
 Check if it works on Data Tranforms like rotation.
