@@ -131,7 +131,7 @@ Try defacing on the network
 
 write scripts for automating preprocess input 
 
-write scripts for easy installation
+write scripts for easy installation  [[https://drive.google.com/open?id=1Z7v9WAZnzMWnQytlFd9_NOlQZoXNWSa4]]
 
 make a poster
 
