@@ -1,4 +1,4 @@
-Created a new venv for the project, virtualenv tpmedrl
+<!--Created a new venv for the project, virtualenv tpmedrl
 
 source tpmedrl/bin/activate
 
@@ -46,7 +46,7 @@ NotImplementedError
 
 Tried cloning the tensorpack repo since that also has a DQN example code. Didn't work(error1.log).
 
-## Follow This
+## Follow This-->
 
 Created a new venv for trying out the previous version of tensorpack(0.8.0)[[https://github.com/amiralansary/tensorpack-medical/issues/9#issuecomment-493283146]]. Download tensorpack 0.8.0 from [[https://github.com/tensorpack/tensorpack/releases/tag/0.8.0]]. Change setup.cfg to this [[https://github.com/tensorpack/tensorpack/blob/2aefaf781d31a374bcdeafbc36f2e284a38f2286/setup.cfg]]. install tensorpack using python3 setup.py install. Install the rest of the things as done above. Run python3 DQN.py --task eval --algo DQN --gpu 0 --load data/models/DQN_multiscale_brain_mri_point_pc_ROI_45_45_45/model-600000 --files './data/filenames/image_files.txt' './data/filenames/landmark_files.txt'. 
 
