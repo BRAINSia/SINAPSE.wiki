@@ -1,13 +1,15 @@
 ## selected points to mark
 
+EDIT: May 20 , 2019 - Fixed wrong label , will remake the images at a later point from atlas images most likely. l/r_occ_pole Should be l/r_front_pole
+
 * BPons
 * MPJ
 * mid_prim_sup
 * mid_prim_inf
 * r_lat_ext
 * l_lat_ext
-* r_occ_pole
-* l_occ_pole
+* r_front_pole
+* l_front_pole
 * r_sup_ext
 * rostrum
 * genu
