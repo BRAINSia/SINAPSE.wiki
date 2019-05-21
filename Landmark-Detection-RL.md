@@ -125,7 +125,7 @@ Check if it works on Data Tranforms like rotation.
 
 Get the actual coordinates of the predicted fiducials
 
-Read the paper (Brain Constellation)
+Read the paper (Brain Constellation) DONE
 
 Try defacing on the network
 
@@ -135,6 +135,6 @@ write scripts for easy installation  [[https://drive.google.com/open?id=1Z7v9WAZ
 
 make a poster
 
-tensorboard support 
+tensorboard DONE
 
 use all this to get the landmarks AC LE RE PC automatically
