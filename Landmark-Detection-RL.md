@@ -123,13 +123,13 @@ Things to do
 
 Check if it works on Data Tranforms like rotation.
 
-Get the actual coordinates of the predicted fiducials
+Get the actual coordinates of the predicted fiducials DONE in index space. 
 
 Read the paper (Brain Constellation) DONE
 
 Try defacing on the network
 
-write scripts for automating preprocess input 
+write scripts for automating preprocess input DONE
 
 write scripts for easy installation  [[https://drive.google.com/open?id=1Z7v9WAZnzMWnQytlFd9_NOlQZoXNWSa4]]
 
