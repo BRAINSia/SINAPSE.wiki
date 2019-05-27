@@ -121,11 +121,13 @@ add self._images = None on line 174, self._images = [] on line 248, create varia
 
 Things to do
 
-Check on a position sensitive(x and z different) fiducial to see if we need to transform landmarks from x,y,z to z,y,x
+Check to see if output can be improved. Try averaging location over plays. More training
+
+Check on a position sensitive(x and z different) fiducial to see if we need to transform landmarks from x,y,z to z,y,x DONE
 
 Check if it works on Data Tranforms like rotation.
 
-Get the actual coordinates of the predicted fiducials DONE in index space. 
+Get the actual coordinates of the predicted fiducials DONE. 
 
 Read the paper (Brain Constellation) DONE
 
