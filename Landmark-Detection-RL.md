@@ -121,6 +121,8 @@ add self._images = None on line 174, self._images = [] on line 248, create varia
 
 Things to do
 
+Fix up the mean location and input due to irregularity in landmark files. Account for missing landmarks
+
 Check to see if output can be improved. Try averaging location over plays. More training
 
 Check on a position sensitive(x and z different) fiducial to see if we need to transform landmarks from x,y,z to z,y,x DONE
