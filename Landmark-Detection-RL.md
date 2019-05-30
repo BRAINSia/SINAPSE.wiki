@@ -121,6 +121,8 @@ add self._images = None on line 174, self._images = [] on line 248, create varia
 
 Things to do
 
+Try out other variants, DDQN etc
+
 Fix up the mean location and input due to irregularity in landmark files. Account for missing landmarks
 
 Check to see if output can be improved. Try averaging location over plays. More training
