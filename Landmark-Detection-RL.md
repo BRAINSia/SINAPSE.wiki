@@ -123,9 +123,7 @@ Things to do
 
 Try out other variants, DDQN etc
 
-Fix up the mean location and input due to irregularity in landmark files. Account for missing landmarks
-
-Check to see if output can be improved. Try averaging location over plays. More training
+Fix up the mean location and input due to irregularity in landmark files. Account for missing landmarks DONE
 
 Check on a position sensitive(x and z different) fiducial to see if we need to transform landmarks from x,y,z to z,y,x DONE
 
@@ -135,7 +133,7 @@ Get the actual coordinates of the predicted fiducials DONE.
 
 Read the paper (Brain Constellation) DONE
 
-Try defacing on the network
+Try defacing on the network 
 
 write scripts for automating preprocess input DONE
 
@@ -145,4 +143,4 @@ make a poster
 
 tensorboard DONE
 
-use all this to get the landmarks AC LE RE PC automatically
+use all this to get the landmarks AC LE RE PC automatically DONE
