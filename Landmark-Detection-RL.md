@@ -123,30 +123,14 @@ Things to do
 
 Check whats wrong with the 250 imgs mri_deface.
 
-Change header of fiducial files
-
 Try different types of heuristics for the model. Coarse to Fine. 5lmks -> 15 lmks -> ... (initializer and/or params in net) and optimize these too
 
 Try out other variants, DDQN etc
 
-Fix up the mean location and input due to irregularity in landmark files. Account for missing landmarks DONE
-
-Check on a position sensitive(x and z different) fiducial to see if we need to transform landmarks from x,y,z to z,y,x DONE
-
 Check if it works on Data Tranforms like rotation.
 
-Get the actual coordinates of the predicted fiducials DONE. 
-
-Read the paper (Brain Constellation) DONE
-
 Try defacing on the network 
-
-write scripts for automating preprocess input DONE
 
 write scripts for easy installation  [[https://drive.google.com/open?id=1Z7v9WAZnzMWnQytlFd9_NOlQZoXNWSa4]]
 
 make a poster
-
-tensorboard DONE
-
-use all this to get the landmarks AC LE RE PC automatically DONE
