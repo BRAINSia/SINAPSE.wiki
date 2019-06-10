@@ -26,13 +26,13 @@ Here replace zz with your mount dir
 
 ## NRG Face Masking
 
-Save this code somewhere as [nrg-facemasking.py](https://gist.github.com/ArjitJ/b206c1791130fc3cfb16a52a5af13430)
+Source [nrg-facemasking.py](https://gist.github.com/ArjitJ/b206c1791130fc3cfb16a52a5af13430)
 
 Pull https://hub.docker.com/r/arjitj/nrg-face-mask and Run
 
-Go to the directory you saved nrg-facemasking.py in and run in parallel (This is inside the docker container)
+Go to the directory you created files.txt and run in parallel (This is inside the docker container)
 
-`parallel --jobs 9 'python3 nrg-facemasking.py --inputpath {1}' :::: files.txt`
+`parallel --jobs 9 'nrg-facemasking --inputpath {1}' :::: files.txt`
 
 
 
