@@ -121,6 +121,8 @@ add self._images = None on line 174, self._images = [] on line 248, create varia
 
 Things to do
 
+Change Value name to Advantage in DQN.py in multiagent code everywhere!
+
 Try different types of heuristics for the model. Coarse to Fine. 5lmks -> 15 lmks -> ... (initializer and/or params in net) and optimize these too
 
 Try out other variants, DDQN etc
