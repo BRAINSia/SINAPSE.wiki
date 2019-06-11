@@ -127,8 +127,7 @@ Try out other variants, DDQN etc
 
 Check if it works on Data Tranforms like rotation.
 
-Try defacing on the network 
-
-write scripts for easy installation  [[https://drive.google.com/open?id=1Z7v9WAZnzMWnQytlFd9_NOlQZoXNWSa4]]
-
+write scripts for easy installation  
+SINGLE https://drive.google.com/open?id=1Z7v9WAZnzMWnQytlFd9_NOlQZoXNWSa4  
+MULTI https://drive.google.com/drive/folders/1Z-CUYFA1foSXfzuvo5Po4v4beMnsD7LS?usp=sharing  
 make a poster
