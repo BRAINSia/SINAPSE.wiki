@@ -1,3 +1,4 @@
+# Completed and Rechecked
 ## selected points to mark
 
 EDIT: May 20 , 2019 - Fixed wrong label , will remake the images at a later point from atlas images most likely. l/r_occ_pole Should be l/r_front_pole
