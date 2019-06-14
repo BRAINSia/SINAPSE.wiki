@@ -12,7 +12,8 @@ Created Sphinx Documentation for CreateSegmentationFile - takes in a labelmap an
 CreateSegmentationEditor uses python combined with nodes in SLICER to automatically generate a segmentation for an inputted labelmap.
 Generally took good notes on the SLICER wiki pages. Use those as references as well
 
-MINIPIG BRAIN PROJECT
+# MINIPIG BRAIN PROJECT
+
 Inspected 34 subjects totalling 124 individual scans ( some subjects had multiple sessions, some only had 1)
 Used Slicer to create fcsv files that contain the following markups of the brain
 BPons
@@ -25,12 +26,18 @@ Rostrum
 Genu
 r/l_ventricle
 r/l_caud_head
+
 The same process was then repeated for the initial ATLAS images, in creating the original fcsv files
 This each of the 5 atlas images all have an image, corresponding atlas labelmap, and corresponding landmarks saved as a fcsv
+
 The atlas images,fcsvs,and label-maps are then fed into a pipeline where they are transformed into the same image space as the current subject that is being processed. 0.These 5 transforms are then applied and reregistered to create a new labelmap using antsJointFusion. The output of this joint fusion is a completed labelmap where all 5 of the labelmaps have been transformed to the new image space, using nearest neighbor for pixel approximation, while using the brain images of the ATLASES and the image that the transfer is happening to, looking at the general pixel intensity/density of the mri
+
 The resulting labelmaps were then checked after this initial run with the labelmap being ovelayed over the subject brain. A csv file containing 18 of these subjects of the initial run were then selected due to having good fit with the image. These 18 generated labelmaps were then reapplied IN ADDITION TO THE ATLAS LABELMAPS to attempt to further hone in the labelmap generation in simulated Bootstrapping 
+
 Due to there not being an incredible match for most of the labelmaps after the second run, I went back and checked the fcsv files and moved around all points on the cerebrum, because there was a tendency for the transforms to shrink to just inside where the actual cerebrum location was. When reviewing the markups there was a tendency for those locations to be just inside where they should have initially been placed.
+
 Steps 4 and 5 were then repeated with the more accurate fcsv files, there was noticeably better results for the edge of the cerebrum when antsJointFusion finished.
+
 Still had brain images where there were large leaks outside where the brain was
 putamen  / ventricle / label placement for the inside of the brain is accurate
 Most error comes from the cerebrum label result or around the brain stem
