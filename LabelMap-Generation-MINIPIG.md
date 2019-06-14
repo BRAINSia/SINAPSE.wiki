@@ -1,0 +1,49 @@
+# Documentation for MINIPIG brain Labelmap Generation
+
+
+Current projects completed on CAUDATE;
+
+Source code browsing for SLICER and how it stores and processes files using Python 
+
+
+Created Sphinx Documentation for CreateSegmentationFile - takes in a labelmap and then uses Slicers Segmentation Editor to create a new .nrrd.seg image
+
+
+CreateSegmentationEditor uses python combined with nodes in SLICER to automatically generate a segmentation for an inputted labelmap.
+Generally took good notes on the SLICER wiki pages. Use those as references as well
+
+MINIPIG BRAIN PROJECT
+Inspected 34 subjects totalling 124 individual scans ( some subjects had multiple sessions, some only had 1)
+Used Slicer to create fcsv files that contain the following markups of the brain
+BPons
+MPJ
+mid_prim_sup/inf
+r/l_lat_ext
+r/l_front_pole
+r/l_sup_ext
+Rostrum
+Genu
+r/l_ventricle
+r/l_caud_head
+The same process was then repeated for the initial ATLAS images, in creating the original fcsv files
+This each of the 5 atlas images all have an image, corresponding atlas labelmap, and corresponding landmarks saved as a fcsv
+The atlas images,fcsvs,and label-maps are then fed into a pipeline where they are transformed into the same image space as the current subject that is being processed. 0.These 5 transforms are then applied and reregistered to create a new labelmap using antsJointFusion. The output of this joint fusion is a completed labelmap where all 5 of the labelmaps have been transformed to the new image space, using nearest neighbor for pixel approximation, while using the brain images of the ATLASES and the image that the transfer is happening to, looking at the general pixel intensity/density of the mri
+The resulting labelmaps were then checked after this initial run with the labelmap being ovelayed over the subject brain. A csv file containing 18 of these subjects of the initial run were then selected due to having good fit with the image. These 18 generated labelmaps were then reapplied IN ADDITION TO THE ATLAS LABELMAPS to attempt to further hone in the labelmap generation in simulated Bootstrapping 
+Due to there not being an incredible match for most of the labelmaps after the second run, I went back and checked the fcsv files and moved around all points on the cerebrum, because there was a tendency for the transforms to shrink to just inside where the actual cerebrum location was. When reviewing the markups there was a tendency for those locations to be just inside where they should have initially been placed.
+Steps 4 and 5 were then repeated with the more accurate fcsv files, there was noticeably better results for the edge of the cerebrum when antsJointFusion finished.
+Still had brain images where there were large leaks outside where the brain was
+putamen  / ventricle / label placement for the inside of the brain is accurate
+Most error comes from the cerebrum label result or around the brain stem
+Next steps taken are to try and accurately give a placeholder that isnt a brain marker, but is relative to easily found markers (i.e. AC +- 3x the difference between AC and PC on the same plane)
+The issue with the way current landmarks are set up, is that most of the landmarks tend to fall on 1 of 2 planes, and that is mirrored on each side, so any variation off those planes in the transform causes there to be a huge effect on the following transform that occurs in antsJointFusion
+These different points added to the fcsv files do not seem to make the results better
+Edge of the brain is expanding outwards way further than it should
+The anchor points dont seem to be working as they would be intended to
+
+
+
+Masked images are created from the transformed image space, but the original image does not get masked, just a combination of those input masks
+
+Maybe if there was a way to pre mask out the brain itself and then just use that as the final output mask after the ants fusion
+
+That would get rid of the leaking - i have a feeling that the masks being applied juts allow for too much wiggle room
