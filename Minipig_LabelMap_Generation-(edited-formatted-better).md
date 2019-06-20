@@ -44,3 +44,4 @@
         * the transformed image is then saved as$(pwd)/${subj_study}/ImageFilesLinear/atlas${i}_${INTERPMODE}_2_${subj_study}.nii 
     4. We then repeat the same process for the atlas labelmap images, since those are still going to be in the same image space as the original untransformed image.
         * the only difference is that NearestNeighbor is used as the Interpolation mode, so that there is no extra label numbers applied to the original (ie averages / haloing due to other interpolation methods) , and just a transform is applied
+    5. Now we use the transformed ATLAS images and label maps with antsJointFusion 
