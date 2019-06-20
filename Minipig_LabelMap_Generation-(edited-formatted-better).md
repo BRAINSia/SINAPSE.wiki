@@ -44,4 +44,5 @@
         * the transformed image is then saved as$(pwd)/${subj_study}/ImageFilesLinear/atlas${i}_${INTERPMODE}_2_${subj_study}.nii 
     4. We then repeat the same process for the atlas labelmap images, since those are still going to be in the same image space as the original untransformed image.
         * the only difference is that NearestNeighbor is used as the Interpolation mode, so that there is no extra label numbers applied to the original (ie averages / haloing due to other interpolation methods) , and just a transform is applied
-    5. Now we use the transformed ATLAS images and label maps with antsJointFusion 
+    5. Now we use the transformed ATLAS images and label maps with antsJointFusion. For this process We insert all the atlas images , labelmaps ,and the masks that were created from the transformed images, to get an output of those 5 atlases applied to the image space of the minipig brain
+        *search radius of 3 , 5 , 9 were used in testing, and there was no significant change besides spilling outside of the brain area.
