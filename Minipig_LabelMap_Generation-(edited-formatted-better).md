@@ -49,3 +49,4 @@
 
 ### Other Steps taken and problems.
     * Main issue is the labelmap thats resultant spilling out of the brain image, or not expanding to the outer part of the cerebrum enough
+        ![AtdsJointFusionAdaTest1](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/antsJointFusionResults/AdaBadLabelmapResult.png)
