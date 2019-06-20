@@ -62,6 +62,6 @@
 ![Bad_second_run](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/antsJointFusionResults/Ada2_2013.png)
 
 
-#### Better Fitting Labelmap example 
+#### Better Fitting Labelmap example (still some filling errors) 
 
 ![OutputIm](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/antsJointFusionResults/Better_FitJuliana.png)
