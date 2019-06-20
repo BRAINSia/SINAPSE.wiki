@@ -25,7 +25,7 @@
     * 3x ditance (AC_PC) to both the left and the right of the PC (same plane, adjusted if the brain was not centered)
 3. Repeated this markup process for the 5 ATLAS brain scans provided.
 4. Wrote small test scripts to get used to how BRAINSLandmarkInitializer and antsJointFusion worked.
-5. Began larger process of applying multiple masks and transforms to BRAINSLandmarkInitializer and antsJointFusion
+5. Began larger process of applying multiple masks and transforms to BRAINSLandmarkInitializer, BRAINSResample , and antsJointFusion
 
 
 ## Script Steps / Logic
@@ -38,5 +38,5 @@
     1. Before we apply the transform, we use the labelmap and the the original ATLAS image, to create an image that masks out all values but the brain. This way the brain is the only thing that has pixel values after the transform to the new image space occurs.
         * all cropped images are labeled as `atlas${i}_Label_2_${subj_study}_${TFMTYPE2}_skull_cropped.nii` , where `i` is the atlas number , `subj_study` is the current atlas subjects study file name, and `tfmtype2` is the transform that will later be applied **CHECK THIS THIS MAY BE THE ISSUE TFMTYPE2 BEING CALLED BEFORE INSTANTIATION**
 
-
-
+    2. Run The BRAINSLandmarkInitializer. transform file is written as .h5
+        * `$(pwd)/${subj_study}/TransformFiles/testatlas${i}_2_${subj_study}_${TFMTYPE}_${INTERPMODE}.h5` , where `i` is the atlas number, `subj_study` is the subject study (date/name/ect) , `TFMTYPE` is the transform type (will always be Affine in this case) , and `INTERPMODE` is the interpolation (Linear)
