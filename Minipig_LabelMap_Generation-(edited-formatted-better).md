@@ -40,3 +40,7 @@
 
     2. Run The BRAINSLandmarkInitializer. transform file is written as .h5
         * `$(pwd)/${subj_study}/TransformFiles/testatlas${i}_2_${subj_study}_${TFMTYPE}_${INTERPMODE}.h5` , where `i` is the atlas number, `subj_study` is the subject study (date/name/ect) , `TFMTYPE` is the transform type (will always be Affine in this case) , and `INTERPMODE` is the interpolation (Linear)
+    3. This .h5 is then used by BRAINSResample to transform the image into the same image space that the MINIPIG subject is located
+        * the transformed image is then saved as$(pwd)/${subj_study}/ImageFilesLinear/atlas${i}_${INTERPMODE}_2_${subj_study}.nii 
+    4. We then repeat the same process for the atlas labelmap images, since those are still going to be in the same image space as the original untransformed image.
+        * the only difference is that NearestNeighbor is used as the Interpolation mode, so that there is no extra label numbers applied to the original (ie averages / haloing due to other interpolation methods) , and just a transform is applied
