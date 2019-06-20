@@ -73,3 +73,5 @@
 ## Results and File Structure
 
 * currently all results are located in the `20180514_MiniPig_BIDS` folder
+
+TestScriptAtlas - location of scripts and the overhead folder location where all results will be located
