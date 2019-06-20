@@ -34,5 +34,7 @@
     * you will also need a weight file that is provided in the folder of the script, as well as the python script  `MaskImage.py` , which is used  to mask resulting transforms that are applied to the ATLAS images, to exclude all non-brain pixels when being applied to antsJointFusion
 2. Find all the pairs of images and their matching fcsv files. Currently since there is an fcsv file for every subject, and they all follow the same naming convention, you can put these into an array in bash , and just call them to be ran in a loop per subject (probably should be changed to check to make sure these numbers match)
 ### enter loop and start processing / transforming images (for each atlas the following happens)
-3. Since the goal is to transform all the atlas images to the new image space of the subject, we need to run the BRAINSLandmarkInitializer code
+3. Since the goal is to transform all the atlas images to the new image space of the subject, we need to run the BRAINSLandmarkInitializer code.
+    1.
+
 
