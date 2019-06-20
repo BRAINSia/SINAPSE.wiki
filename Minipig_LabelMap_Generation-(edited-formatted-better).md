@@ -50,6 +50,10 @@
 4. Resulatant label masks were then observed, and the top matching label maps were chosed to be added to the registration pseaudo-ATLAS list. This list of ~18 ATLAS images was then reapplied through the same exact process, but with the additional new ATLASES fed into the system. 
 
 ### Other Steps taken and problems.
+
     * Main issue is the labelmap thats resultant spilling out of the brain image, or not expanding to the outer part of the cerebrum enough
-#### first round ADA , poor labelmap generation from antsJointFusion
+
+#### first round subject Ada2013 , poor labelmap generation from antsJointFusion
 ![test](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/antsJointFusionResults/AdaBadLabelmapResult.png)
+
+#### second round subject Ada2013
