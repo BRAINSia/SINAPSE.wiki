@@ -65,3 +65,7 @@
 #### Better Fitting Labelmap example (still some filling errors) 
 
 ![OutputIm](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/antsJointFusionResults/Better_FitJuliana.png)
+
+#### Better Fitting round 2 ( you can see some filling areas on the frontal portion of the cerebrum)
+
+![JulianaRound2](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/antsJointFusionResults/JuliannaRound2.png)
