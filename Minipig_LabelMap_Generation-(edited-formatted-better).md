@@ -60,3 +60,8 @@
 #### second round subject Ada2013
 
 ![Bad_second_run](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/antsJointFusionResults/Ada2_2013.png)
+
+
+#### Better Fitting Labelmap example 
+
+![OutputIm](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/antsJointFusionResults/Better_FitJuliana.png)
