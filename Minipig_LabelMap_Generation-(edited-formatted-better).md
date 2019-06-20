@@ -6,13 +6,15 @@
 ### Steps
 
 1. Inspect subject minipig scans, and mark off which ones that have extremely blurry or orientation problems (only 1-2 subjects)
-2. Individually mark the following brain locations on every minipig scan.
+2. Individually mark the following brain locations on every minipig scan. These markups were saved to .fcsv files that were labelled the same name as the minipig scan file, with _markup.fcsv added to the file ending in place of the .nii.gz
     * BPons
     * MPJ
+    * VN4
     * mid_prim_sup
     * mid_prim_inf
     * r/l_lat_ext
     * r/l_front_pole
+    * r/l_sup_ext
     * Rostrum
     * Genu
     * l/r_ventricle (in most cases)
