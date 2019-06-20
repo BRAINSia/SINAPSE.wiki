@@ -66,6 +66,6 @@
 
 ![OutputIm](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/antsJointFusionResults/Better_FitJuliana.png)
 
-#### Better Fitting round 2 ( you can see some filling areas on the frontal portion of the cerebrum)
+#### Better Fitting round 2 (you can see some filling areas on the frontal portion of the cerebrum, as well as the brain stem / BPONS area)
 
 ![JulianaRound2](https://github.com/BRAINSia/SINAPSE/blob/master/KevinKnoernschild_ScreenShots/antsJointFusionResults/JuliannaRound2.png)
