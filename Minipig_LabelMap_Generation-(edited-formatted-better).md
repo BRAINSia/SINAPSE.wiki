@@ -35,6 +35,8 @@
 2. Find all the pairs of images and their matching fcsv files. Currently since there is an fcsv file for every subject, and they all follow the same naming convention, you can put these into an array in bash , and just call them to be ran in a loop per subject (probably should be changed to check to make sure these numbers match)
 ### enter loop and start processing / transforming images (for each atlas the following happens)
 3. Since the goal is to transform all the atlas images to the new image space of the subject, we need to run the BRAINSLandmarkInitializer code.
-    1. testline
+    1. Before we apply the transform, we use the labelmap and the the original ATLAS image, to create an image that masks out all values but the brain. This way the brain is the only thing that has pixel values after the transform to the new image space occurs.
+        * all cropped images are labeled as `atlas${i}_Label_2_${subj_study}_${TFMTYPE2}_skull_cropped.nii` , where `i` is the atlas number , `subj_study` is the current atlas subjects study file name, and `tfmtype2` is the transform that will later be applied **CHECK THIS THIS MAY BE THE ISSUE TFMTYPE2 BEING CALLED BEFORE INSTANTIATION**
+
 
 
