@@ -47,6 +47,8 @@
     5. Now we use the transformed ATLAS images and label maps with antsJointFusion. For this process We insert all the atlas images , labelmaps ,and the masks that were created from the transformed images, to get an output of those 5 atlases applied to the image space of the minipig brain
         *search radius of 3 , 5 , 9 were used in testing, and there was no significant change besides spilling outside of the brain area.
 
+4. Resulatant label masks were then observed, and the top matching label maps were chosed to be added to the registration pseaudo-ATLAS list. This list of ~18 ATLAS images was then reapplied through the same exact process, but with the additional new ATLASES fed into the system. 
+
 ### Other Steps taken and problems.
     * Main issue is the labelmap thats resultant spilling out of the brain image, or not expanding to the outer part of the cerebrum enough
 #### first round ADA , poor labelmap generation from antsJointFusion
