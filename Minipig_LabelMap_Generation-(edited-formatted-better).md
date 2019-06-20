@@ -72,3 +72,4 @@
 
 ## Results and File Structure
 
+* currently all results are located in the `20180514_MiniPig_BIDS` folder
