@@ -23,5 +23,15 @@
     * PC
     * 4x distance (AC-PC) in front of the PC (same plane, adjusted if the brain was not centered)
     * 3x ditance (AC_PC) to both the left and the right of the PC (same plane, adjusted if the brain was not centered)
+3. Repeated this markup process for the 5 ATLAS brain scans provided.
+4. Wrote small test scripts to get used to how BRAINSLandmarkInitializer and antsJointFusion worked.
+5. Began larger process of applying multiple masks and transforms to BRAINSLandmarkInitializer and antsJointFusion
 
+
+## Script Steps / Logic
+1. To call the script, type `bash testscript.sh /Shared/johnsonhj/2018Projects/20180514_MiniPig_BIDS/testscriptAtlas/AtlasLabel_t1_pair.csv /Shared/johnsonhj/2018Projects/20180514_MiniPig_BIDS/fcsv_Im_Pairs`
+    * AtlasLabel_t1_pair.csv is a csv file that contains all the atlas images, and their corresponding label maps and fcsv markup files
+    * you will also need a weight file that is provided in the folder of the script, as well as the python script  `MaskImage.py` , which is used  to mask resulting transforms that are applied to the ATLAS images, to exclude all non-brain pixels when being applied to antsJointFusion
+2.
+3.
 
