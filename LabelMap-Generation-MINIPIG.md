@@ -54,3 +54,8 @@ Masked images are created from the transformed image space, but the original ima
 Maybe if there was a way to pre mask out the brain itself and then just use that as the final output mask after the ants fusion
 
 That would get rid of the leaking - i have a feeling that the masks being applied juts allow for too much wiggle room
+
+
+sub-Cleopatra262_ses-20130617_run-113928_T1w_1_5AtlasTestOutput_AffineTransform_label_AffineTransform-Linearimage.nii
+
+check
