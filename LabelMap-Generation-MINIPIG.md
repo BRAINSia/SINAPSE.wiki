@@ -57,7 +57,7 @@ That would get rid of the leaking - i have a feeling that the masks being applie
 currently rerunning transform and fusion for 3 subjects that were skipped over for some reason. 115 scans are ready of the 118
 
 
-118 labelmaps are located in /Shared/johnsonhj/2018Projects/20180514_MiniPig_BIDS/Final_Labelmaps.
+118 labelmaps are located in `/Shared/johnsonhj/2018Projects/20180514_MiniPig_BIDS/Final_Labelmaps.`
 
 Naming structure as follows {subject}_{session_date_run}_T1w_label.nii
 
