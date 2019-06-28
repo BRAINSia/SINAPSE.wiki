@@ -72,7 +72,7 @@ Code/useful files links:
 
 [CreateLabelMap](https://github.com/BRAINSia/SINAPSE/blob/master/NF1LabelMapGeneration06.28.2019/Create_LabelMap.sh)
 
-[ReApply (secondary run with 17 reference images/masks)](https://github.com/BRAINSia/SINAPSE/blob/master/NF1LabelMapGeneration06.28.2019/ReApply.sh)
+[ReApply] (secondary run with 17 reference images/masks)](https://github.com/BRAINSia/SINAPSE/blob/master/NF1LabelMapGeneration06.28.2019/ReApply.sh)
 
 [MaskImage.py](https://github.com/BRAINSia/SINAPSE/blob/master/NF1LabelMapGeneration06.28.2019/MaskImage.py)
 
