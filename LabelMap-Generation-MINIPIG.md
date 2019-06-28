@@ -68,7 +68,7 @@ FileStructure - /Shared/johnsonhj/2018Projects/20180514_MiniPig_BIDS contains al
 
 Final_Labelmaps contains the resultant labelmaps for all T1w images. Fcsv_Im_Pairs contains T1 image , Fcsv file containing labels, as well as the final labelmap that was generated from 2 rounds of joint fusion (first round using origninal atlas images, second round using original atlas images, and 12 best fitting subject labelmaps from the first round)
 
-Code/useful files links:
+Code/useful files links to SINAPSE backups:
 
 [CreateLabelMap](https://github.com/BRAINSia/SINAPSE/blob/master/NF1LabelMapGeneration06.28.2019/Create_LabelMap.sh)
 
