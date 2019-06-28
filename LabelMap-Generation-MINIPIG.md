@@ -14,6 +14,9 @@ Generally took good notes on the SLICER wiki pages. Use those as references as w
 
 # MINIPIG BRAIN PROJECT
 
+
+**RESULTS LOCATED IN DIRECTORY** : `/Shared/johnsonhj/2018Projects/20180514_MiniPig_BIDS/fcsv_Im_Pairs`
+
 Inspected 35 subjects totaling 118 (double checked source data and counted) individual scans ( some subjects had multiple sessions, some only had 1)
 Used Slicer to create fcsv files that contain the following markups of the brain
 BPons
