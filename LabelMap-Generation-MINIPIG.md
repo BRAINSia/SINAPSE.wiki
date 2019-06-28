@@ -86,6 +86,8 @@ Final_Labelmaps contains the resultant labelmaps for all T1w images. Fcsv_Im_Pai
 
 [ExtractBrain.py](https://github.com/BRAINSia/SINAPSE/blob/master/NF1LabelMapGeneration06.28.2019/ExtractBrain.py)
 
+Extract brain is used to make sure the only input image data is from the brain region, and MaskImage is used to create a binary mask of the extracted region. This is used in the antsJointFusion as an input mask in the image space that is needed.
+
 ## WikiPageLinks:
 
 [Minipig_LabelMap_Generation](https://github.com/BRAINSia/SINAPSE/wiki/Minipig_LabelMap_Generation-(edited-formatted-better))
