@@ -53,9 +53,7 @@ Maybe if there was a way to pre mask out the brain itself and then just use that
 
 That would get rid of the leaking - i have a feeling that the masks being applied juts allow for too much wiggle room
 
-
-currently rerunning transform and fusion for 3 subjects that were skipped over for some reason. 115 scans are ready of the 118
-
+The final solution for the time being is to go through the 2nd generation of images (generated from the best labelmaps and the original atlases) and hand edit the edges where the labelmap of the brain is overrunning into the skull/surrounding area.
 
 118 labelmaps are located in `/Shared/johnsonhj/2018Projects/20180514_MiniPig_BIDS/Final_Labelmaps.`
 
