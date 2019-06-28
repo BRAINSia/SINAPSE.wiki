@@ -55,6 +55,8 @@ That would get rid of the leaking - i have a feeling that the masks being applie
 
 The final solution for the time being is to go through the 2nd generation of images (generated from the best labelmaps and the original atlases) and hand edit the edges where the labelmap of the brain is overrunning into the skull/surrounding area.
 
+For future reference, you need to use slicer to edit the labelmaps. Drag/load the T1Image and the labelmap, and then right click the labelmap under the "Data" tab. Click create segmentation in that drop down menu, and then go to the "segmentation editor" in the dropdown tool. You can go slice by slice, or you can use the 3d view and click either paint/erase depending on what you want to do, as well as the 3d sphere fill option. This will help you cover more area and not have to go slice by slice. You can increase the size of the sphere/circle using shift and the scroll wheel. Left click to paint/erase based off what you are wanting to do
+
 118 labelmaps are located in `/Shared/johnsonhj/2018Projects/20180514_MiniPig_BIDS/Final_Labelmaps.`
 
 Naming structure as follows {subject}_{session_date_run}_T1w_label.nii
@@ -84,3 +86,4 @@ Final_Labelmaps contains the resultant labelmaps for all T1w images. Fcsv_Im_Pai
 
 [SLICER_Segmentation_Src_research](https://github.com/BRAINSia/SINAPSE/wiki/SLICER_Segmentation_Src_research)
 
+## 
