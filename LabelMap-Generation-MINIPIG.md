@@ -47,8 +47,6 @@ These different points added to the fcsv files do not seem to make the results b
 Edge of the brain is expanding outwards way further than it should
 The anchor points dont seem to be working as they would be intended to
 
-
-
 Masked images are created from the transformed image space, but the original image does not get masked, just a combination of those input masks
 
 Maybe if there was a way to pre mask out the brain itself and then just use that as the final output mask after the ants fusion
@@ -56,12 +54,6 @@ Maybe if there was a way to pre mask out the brain itself and then just use that
 That would get rid of the leaking - i have a feeling that the masks being applied juts allow for too much wiggle room
 
 
-sub-Cleopatra262_ses-20130617_run-113928_T1w_1_5AtlasTestOutput_AffineTransform_label_AffineTransform-Linearimage.nii
-
-sub-Diana137_ses-20151221_run-095909_T1w_5AtlasTestOutput_AffineTransform_label_AffineTransform-Linearimage.nii
-
-sub-Kate142_ses-20160107_T1w_5AtlasTestOutput_AffineTransform_label_AffineTransform-Linearimage.nii
-
-sub-Nitokris312_ses-20130912_run-094911_T1w_5AtlasTestOutput_AffineTransform_label_AffineTransform-Linearimage.nii
+currently rerunning transform and fusion for 3 subjects that were skipped over for some reason. 115 scans are ready of the 118
 
 check
