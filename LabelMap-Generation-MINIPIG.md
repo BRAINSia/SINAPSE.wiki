@@ -59,6 +59,8 @@ For future reference, you need to use slicer to edit the labelmaps. Drag/load th
 
 118 labelmaps are located in `/Shared/johnsonhj/2018Projects/20180514_MiniPig_BIDS/Final_Labelmaps.`
 
+Rerun directory is just for dragging individual cases when calling the main functions.
+
 Naming structure as follows {subject}_{session_date_run}_T1w_label.nii
 
 example) sub-Katharina160_ses-20130328_run-094446_T1w_label.nii
@@ -67,6 +69,12 @@ example) sub-Katharina160_ses-20130328_run-094446_T1w_label.nii
 FileStructure - /Shared/johnsonhj/2018Projects/20180514_MiniPig_BIDS contains all the resultant files, as well as the original data. Derivatives and sourcedata are the original data that was provided, and the T1w images were transferred to the directory location fcsv_Im_Pairs, to avoid messing with original data.
 
 Final_Labelmaps contains the resultant labelmaps for all T1w images. Fcsv_Im_Pairs contains T1 image , Fcsv file containing labels, as well as the final labelmap that was generated from 2 rounds of joint fusion (first round using origninal atlas images, second round using original atlas images, and 12 best fitting subject labelmaps from the first round)
+
+`/Shared/johnsonhj/2018Projects/20180514_MiniPig_BIDS/testscriptAtlas` is where everything code related or csv related is located. Csv files provided in this folder are specifically for the locations of the input images/atlas labels depending on if its first or second run with the original 5 or combined 18 labelmap references.
+* `AtlasLabel_t1_pair.csv` is the original 5 atlas list
+* `atlasinputs.csv ` is the combined list
+
+
 
 ## Code/useful files links to SINAPSE backups:
 
