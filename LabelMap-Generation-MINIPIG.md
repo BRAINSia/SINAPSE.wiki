@@ -14,7 +14,7 @@ Generally took good notes on the SLICER wiki pages. Use those as references as w
 
 # MINIPIG BRAIN PROJECT
 
-Inspected 34 subjects totalling 124 individual scans ( some subjects had multiple sessions, some only had 1)
+Inspected 34 subjects totalling 118 (double checked source data and counted) individual scans ( some subjects had multiple sessions, some only had 1)
 Used Slicer to create fcsv files that contain the following markups of the brain
 BPons
 MPJ
