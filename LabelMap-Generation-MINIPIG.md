@@ -80,4 +80,9 @@ Final_Labelmaps contains the resultant labelmaps for all T1w images. Fcsv_Im_Pai
 
 ## WikiPageLinks:
 
+[Minipig_LabelMap_Generation](https://github.com/BRAINSia/SINAPSE/wiki/Minipig_LabelMap_Generation-(edited-formatted-better))
+
+[Segmentation Automation Ideas](https://github.com/BRAINSia/SINAPSE/wiki/Segmentation-Automation-Ideas)
+
+[SLICER_Segmentation_Src_research](https://github.com/BRAINSia/SINAPSE/wiki/SLICER_Segmentation_Src_research)
 
