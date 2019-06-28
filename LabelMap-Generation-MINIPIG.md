@@ -86,4 +86,4 @@ Final_Labelmaps contains the resultant labelmaps for all T1w images. Fcsv_Im_Pai
 
 [SLICER_Segmentation_Src_research](https://github.com/BRAINSia/SINAPSE/wiki/SLICER_Segmentation_Src_research)
 
-## 
+## Segmentation Links (automation may be useful)
