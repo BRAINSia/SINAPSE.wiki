@@ -64,6 +64,6 @@ Naming structure as follows {subject}_{session_date_run}_T1w_label.nii
 example) sub-Katharina160_ses-20130328_run-094446_T1w_label.nii
 
 
+FileStructure - /Shared/johnsonhj/2018Projects/20180514_MiniPig_BIDS contains all the resultant files, as well as the original data. Derivatives and sourcedata are the original data that was provided, and the T1w images were transferred to the directory location fcsv_Im_Pairs, to avoid messing with original data.
 
-
-check
+Final_Labelmaps contains the resultant labelmaps for all T1w images. Fcsv_Im_Pairs contains T1 image , Fcsv file containing labels, as well as the final labelmap that was generated from 2 rounds of joint fusion (first round using origninal atlas images, second round using original atlas images, and 12 best fitting subject labelmaps from the first round)
