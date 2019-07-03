@@ -18,4 +18,4 @@ What I noticed is that training all landmarks greatly improves detection of othe
 
 which is really good for just 3 epochs on unseen data. The model is using only 4-5 GB of GPU memory.  
   
-However, the training is taking very long (Around one day for a whole pass through the data) and ubuntu sometimes randomly kills the process. 
+However, the training is taking very long (Around one day for a whole pass through the data) and ubuntu sometimes randomly kills the process making it even harder to train. 
