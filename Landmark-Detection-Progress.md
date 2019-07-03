@@ -20,22 +20,3 @@ which is really good for just 3 epochs on unseen data. The model is using only 4
   
 However, the training is taking very long (Around one day for a whole pass through the data) and ubuntu sometimes randomly kills the process making it even harder to train. 
 
-Model #2 trained on AC PC LE RE genu VN4 BPons RP (8 lmks) with the default patch size of 27 for 18 epochs (18 passes through the data)  
-
- MEAN OF WEIGHTED ERROR is 0.2619351041609976  
-
- VARIANCE OF WEIGHTED ERROR is 0.04384370158227557  
-
- MAX  OF WEIGHTED ERROR  is 1.58170129377752  
-
-Results for AC Point
-
- MEAN DISTANCE OF AGENT 0 is 0.9706544260968012  
-
- VARIANCE DISTANCE OF AGENT 0 is 0.4081832285155169  
-
- MAX DISTANCE OF AGENT 0 is 3.605551275463989  
-
-
-Time taken is around 4.5 seconds per image
-
