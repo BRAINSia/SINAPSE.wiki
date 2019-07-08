@@ -121,15 +121,8 @@ add self._images = None on line 174, self._images = [] on line 248, create varia
 
 Things to do
 
-Change naming of lmks files inference DQN
-
 Try different types of heuristics for the model. Coarse to Fine. 5lmks -> 15 lmks -> ... (initializer and/or params in net) and optimize these too
-
-Try out other variants, DDQN etc
-
-Check if it works on Data Tranforms like rotation.
 
 write scripts for easy installation  
 SINGLE https://drive.google.com/open?id=1Z7v9WAZnzMWnQytlFd9_NOlQZoXNWSa4  
 MULTI https://drive.google.com/drive/folders/1Z-CUYFA1foSXfzuvo5Po4v4beMnsD7LS?usp=sharing  
-make a poster
