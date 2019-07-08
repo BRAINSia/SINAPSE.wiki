@@ -26,6 +26,8 @@ Here replace zz with your mount dir
 
 ## NRG Face Masking
 
+Presentation : [nrg-facemasking.pdf](https://drive.google.com/file/d/1CQYp-r07lJWfFgiBu_Cl0Zm3O_HThVZz/view?usp=sharing)
+
 Source [nrg-facemasking.py](https://gist.github.com/ArjitJ/b206c1791130fc3cfb16a52a5af13430)
 
 Pull https://hub.docker.com/r/arjitj/nrg-face-mask and Run
